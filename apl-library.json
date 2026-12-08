@@ -1,0 +1,20 @@
+{
+  "name": "syncstream",
+  "package": "syncstream",
+  "version": "1.0.0",
+  "title": "مكتبة syncstream للغة APL",
+  "description": "مكتبة syncstream للغة APL. كلمات عربية للغة APL تلف حزمة syncstream.",
+  "entry": "syncstream_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "syncstream"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "syncstream"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-syncstream"
+}
